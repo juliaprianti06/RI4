@@ -1,0 +1,15 @@
+{
+  "name": "ri4_new",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ri4": "file:../RI4"
+  }
+}
